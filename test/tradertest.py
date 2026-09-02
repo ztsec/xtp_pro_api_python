@@ -33,7 +33,7 @@ class TestApi(TraderApi):
     #@param session_id 资金账户对应的session_id，登录时得到
     #@param server_type 服务类型，1-资金划拨服务，2-查询服务
     #@param status 服务是否可用标识，false-服务不可用，true-服务恢复可用
-    #@remark 用户登录成功时，默认服务可用。当用户收到服务不可用的通知时，之前没有完成的查询，将不再推送后续的查询消息，需要用户等待查询服务恢复后重新发起查询。
+    #@remark 用户登录成功时，默认查询服务可用，资金划拨服务是否可用得等待此回调函数通知。当用户收到服务不可用的通知时，之前没有完成的查询，将不再推送后续的查询消息，需要用户等待查询服务恢复后重新发起查询。
     def onServerStatusNotification(self,session_id,server_type,status):
         """"""
         printFuncName('onServerStatusNotification', session_id,server_type,status)
@@ -557,7 +557,7 @@ class TestApi(TraderApi):
         """"""
         printFuncName('onQueryOtherServerFund', data, error, reqid,session_id)
         print("data['amount']:",data['amount'])#amount
-        print("data['query_type']:",data['query_type'])#查询类型 0-查询金证主柜台可转资金 1-查询一账号两中心设置时，对方节点的资金 2-查询一账号两中心设置时，对方节点的融券卖余额资金 3-查询一账号两中心设置时，对方节点的授信额度
+        print("data['query_type']:",data['query_type'])#查询类型 0-查询金证主柜台可转资金 1-查询一账号两中心设置时，对方节点的资金 2-查询一账号两中心设置时，对方节点的融券卖余额资金 3-查询一账号两中心设置时，对方节点的授信额度  4-查询金证主柜台账户余额  5-查询金证主柜台可取资金
         print("data['query_site']:",data['query_site'])#对应的交易市场 0-主柜台 2-上海节点 4-深圳节点 8-北京节点 16-香港节点 256-未知节点
         print("data['currency_type']:",data['currency_type'])#货币种类 0-人民币 1-美元 2-港币
         if('error_id' in error):

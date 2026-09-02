@@ -455,9 +455,13 @@ namespace XTPX {
 		///查询一账号两中心设置时，对方节点的融券卖余额资金
 		constexpr uint32_t XTP_FUND_QUERY_INTERNAL_REPAY = 2;  
 		///查询一账号两中心设置时，对方节点的授信额度
-		constexpr uint32_t XTP_FUND_QUERY_INTERNAL_CONTRACT = 3; 
+		constexpr uint32_t XTP_FUND_QUERY_INTERNAL_CONTRACT = 3;
+		///查询金证主柜台账户余额
+		constexpr uint32_t XTP_FUND_QUERY_JZ_BALANCE = 4;
+		///查询金证主柜台可取资金
+		constexpr uint32_t XTP_FUND_QUERY_JZ_WITHDRAW = 5;
 		///未知类型
-		constexpr uint32_t XTP_FUND_QUERY_UNKNOWN = 4;
+		constexpr uint32_t XTP_FUND_QUERY_UNKNOWN = 6;
 
 
 		/////////////////////////////////////////////////////////////////////////

@@ -92,7 +92,7 @@ namespace XTPX {
 			XTP_MARKET_TYPE     market;
 			///证券账户（股卡）
 			char                account_id[XTP_ACCOUNT_ID_LEN];
-			/// 主股东账户标识
+			///XTP Pro默认指定交易股东账户标识
 			bool                is_main_account;
 			/// 预留
 			char                unused[2];
