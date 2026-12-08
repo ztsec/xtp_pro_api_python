@@ -26,4 +26,6 @@ python版本api封装使用的Visual Studio 2015，如果本地安装的vs是较
 
   因此所有封装后的python接口方法使用和功能都可以参见C++版本的SDK的接口方法。请在xtpx_quote_api.h、xtpx_trader_api.h两个头文件中了解各个接口的使用及功能。
 
-6. python版本的sdk包，请在git下使用clone下载：https://github.com/ztsec/xtp_pro_api_python.git
+6.etc文件夹里的quote_config.ini是行情配置文件模板，行情login之前先调用接口setConfigFile()设置配置文件quote_config.ini。参数意义请参考官网文档说明：https://xtp.zts.com.cn/docs/xtppro-api/
+
+7.python版本的sdk包，请在git下使用clone下载：https://github.com/ztsec/xtp_pro_api_python.git
